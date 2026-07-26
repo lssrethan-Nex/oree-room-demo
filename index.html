@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Démonstration fictive ORÉE Room — carnet privé du Jardin Aurora.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Jardin Aurora — ORÉE Room</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="demo-banner">Démonstration fictive <button type="button" id="demoInfoButton" aria-expanded="false" aria-controls="demoInfo">À propos</button></div>
+  <div class="demo-info" id="demoInfo" hidden><p>Projet, entreprise, budgets, créneaux et images entièrement fictifs. Vos choix restent sur cet appareil et rien n’est envoyé.</p></div>
+
+  <header class="site-header">
+    <a class="brand" href="#projet" aria-label="ORÉE Room, retour au projet"><span class="brand-mark">O</span><span>ORÉE <small>Room</small></span></a>
+    <nav class="desktop-nav" aria-label="Étapes du projet">
+      <a href="#projet">Projet</a><a href="#scenarios">Explorer</a><a href="#comparaison">Comparer</a><a href="#preparer">Préparer</a>
+    </nav>
+    <a class="selection-link" href="#synthese"><span>Ma sélection</span><strong id="selectionBadge" aria-live="polite">0</strong></a>
+  </header>
+
+  <main id="contenu">
+    <section class="cover" id="projet" aria-labelledby="cover-title">
+      <div class="cover-copy">
+        <p class="eyebrow">CARNET DE PROJET PRIVÉ · VERSION 2</p>
+        <p class="project-id">Jardin Aurora <span>· Île-de-France fictive</span></p>
+        <h1 id="cover-title">Trois visions pour révéler votre jardin.</h1>
+        <p class="lede">Un même arbre conservé, trois niveaux d’intervention et une lecture claire des arbitrages avant notre échange.</p>
+        <dl class="cover-facts"><div><dt>Propositions</dt><dd>3 pistes</dd></div><div><dt>Fourchette</dt><dd>28 500–69 800 € TTC</dd></div><div><dt>Préparé le</dt><dd>25 juillet 2026</dd></div></dl>
+        <div class="actions"><a class="button primary" href="#scenarios">Découvrir les propositions</a><a class="text-link" href="#comparaison">Comparer directement</a></div>
+      </div>
+      <figure class="cover-photo">
+        <img src="assets/aurora-before-photo-4k.jpg" srcset="assets/aurora-before-photo-fhd.jpg 1920w, assets/aurora-before-photo-4k.jpg 3840w" sizes="(max-width:767px) calc(100vw - 32px), 52vw" alt="Vue de référence photoréaliste générée du Jardin Aurora, maison en pierre claire et olivier central" width="3840" height="2160" fetchpriority="high" decoding="async">
+        <figcaption><strong>Vue de référence générée</strong><span>Géométrie indicative · projet fictif</span></figcaption>
+      </figure>
+      <div class="cover-index" aria-label="Résumé des propositions"><span>01 Clairière</span><span>02 Canopée</span><span>03 Horizon</span></div>
+    </section>
+
+    <section class="shared-intent section" aria-labelledby="intent-title">
+      <div><p class="eyebrow">LE PARTI PRIS COMMUN</p><h2 id="intent-title">Ce qui ne change pas.</h2></div>
+      <ol class="principles"><li><span>01</span><strong>L’arbre comme repère</strong><p>Le grand olivier reste le centre de gravité du jardin.</p></li><li><span>02</span><strong>Une circulation lisible</strong><p>Un passage accessible structure chaque proposition.</p></li><li><span>03</span><strong>Une palette sobre en eau</strong><p>Des essences adaptées aux étés plus secs.</p></li></ol>
+    </section>
+
+    <section class="section proposals" id="scenarios" aria-labelledby="scenarios-title">
+      <header class="section-heading"><div><p class="eyebrow">01 — DÉCOUVRIR</p><h2 id="scenarios-title">Choisissez votre niveau d’ambition.</h2></div><p>Une proposition à la fois, toujours au même endroit dans la page pour faciliter la lecture.</p></header>
+      <div class="scenario-nav-wrap">
+        <div class="scenario-tabs" role="tablist" aria-label="Choisir une proposition">
+          <button role="tab" aria-selected="true" aria-controls="panel-a" id="tab-a" data-scenario="a"><small>Essentiel</small>Clairière</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-b" id="tab-b" data-scenario="b" tabindex="-1"><small>Harmonie</small>Canopée</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-c" id="tab-c" data-scenario="c" tabindex="-1"><small>Signature</small>Horizon</button>
+        </div>
+        <p class="scenario-position" id="scenarioPosition" aria-live="polite">Proposition 1 sur 3</p>
+      </div>
+
+      <article class="scenario-panel" id="panel-a" role="tabpanel" aria-labelledby="tab-a" data-panel="a">
+        <figure class="scenario-image"><img src="assets/clairiere-photo-v4-4k.jpg" srcset="assets/clairiere-photo-v4-fhd.jpg 1920w, assets/clairiere-photo-v4-4k.jpg 3840w" sizes="(max-width:767px) calc(100vw - 32px), 54vw" alt="Visualisation d’ambiance générée de Clairière, terrasse minérale claire et plantations autour de l’olivier" width="3840" height="2160" decoding="async"><figcaption>Visualisation d’ambiance générée · géométrie indicative</figcaption></figure>
+        <div class="scenario-detail"><p class="tier">ESSENTIEL · CLAIRIÈRE</p><h3>La justesse des usages essentiels.</h3><p>Une intervention mesurée qui clarifie les circulations, installe une terrasse généreuse et concentre les plantations autour des vues principales.</p><dl class="metrics"><div><dt>Budget estimatif TTC</dt><dd>28 500–31 500 €</dd></div><div><dt>Calendrier</dt><dd>4 à 5 semaines</dd></div></dl><div class="scope"><div><h4>Ce que vous gagnez</h4><ul><li>Terrasse minérale 28 m²</li><li>Trois zones plantées</li><li>Balisage lumineux indicatif</li></ul></div><p><strong>Arbitrage principal</strong>La zone engazonnée reste majoritairement inchangée.</p></div><button class="button preference" data-preference="Clairière">Choisir cette piste</button></div>
+      </article>
+      <article class="scenario-panel" id="panel-b" role="tabpanel" aria-labelledby="tab-b" data-panel="b" hidden>
+        <figure class="scenario-image"><img src="assets/canopee-photo-v4-4k.jpg" srcset="assets/canopee-photo-v4-fhd.jpg 1920w, assets/canopee-photo-v4-4k.jpg 3840w" sizes="(max-width:767px) calc(100vw - 32px), 54vw" alt="Référence d’ambiance générée de Canopée avec pergola, terrasse et plantations en strates" width="3840" height="2160" decoding="async"><figcaption>Référence d’ambiance générée · lieu et géométrie indicatifs</figcaption></figure>
+        <div class="scenario-detail"><p class="tier">HARMONIE · CANOPÉE</p><h3>Une composition complète et équilibrée.</h3><p>Terrasse, ombre et plantations se répondent dans un jardin repris dans son ensemble, structuré par une pergola légère.</p><dl class="metrics"><div><dt>Budget estimatif TTC</dt><dd>43 800–47 600 €</dd></div><div><dt>Calendrier</dt><dd>6 à 7 semaines</dd></div></dl><div class="scope"><div><h4>Ce que vous gagnez</h4><ul><li>Terrasse 36 m²</li><li>Pergola légère fictive</li><li>Plantations multi-strates</li></ul></div><p><strong>Arbitrage principal</strong>La pergola nécessiterait une validation technique.</p></div><button class="button preference" data-preference="Canopée">Choisir cette piste</button></div>
+      </article>
+      <article class="scenario-panel" id="panel-c" role="tabpanel" aria-labelledby="tab-c" data-panel="c" hidden>
+        <figure class="scenario-image"><img src="assets/horizon-photo-v4-4k.jpg" srcset="assets/horizon-photo-v4-fhd.jpg 1920w, assets/horizon-photo-v4-4k.jpg 3840w" sizes="(max-width:767px) calc(100vw - 32px), 54vw" alt="Référence d’ambiance générée d’Horizon avec cuisine extérieure, pergola et bassin décoratif" width="3840" height="2160" decoding="async"><figcaption>Référence d’ambiance générée · lieu et géométrie indicatifs</figcaption></figure>
+        <div class="scenario-detail"><p class="tier">SIGNATURE · HORIZON</p><h3>Une pièce extérieure pour recevoir.</h3><p>Une transformation immersive, avec cuisine extérieure, point d’eau et traitement paysager complet pour prolonger les usages.</p><dl class="metrics"><div><dt>Budget estimatif TTC</dt><dd>64 200–69 800 €</dd></div><div><dt>Calendrier</dt><dd>8 à 10 semaines</dd></div></dl><div class="scope"><div><h4>Ce que vous gagnez</h4><ul><li>Terrasse 44 m²</li><li>Cuisine extérieure fictive</li><li>Pièce d’eau décorative</li></ul></div><p><strong>Arbitrage principal</strong>Les équipements demanderaient des études distinctes.</p></div><button class="button preference" data-preference="Horizon">Choisir cette piste</button></div>
+      </article>
+      <div class="selection-dock" id="selectionDock" hidden><p><strong id="dockTitle"></strong><span>Votre piste préférée est enregistrée sur cet appareil.</span></p><div><button class="text-button" id="undoPreference">Annuler</button><a class="button small" href="#preparer">Préparer l’échange</a></div></div>
+      <p class="estimate-note">Estimations et contenus entièrement fictifs, sans valeur contractuelle.</p>
+    </section>
+
+    <section class="compare-wrap" id="comparaison" aria-labelledby="compare-title"><div class="section">
+      <header class="section-heading light"><div><p class="eyebrow">02 — COMPRENDRE LES ÉCARTS</p><h2 id="compare-title">Ce que chaque palier ajoute.</h2></div><p>Une lecture orientée décision plutôt qu’une accumulation de caractéristiques.</p></header>
+      <div class="desktop-table"><table><thead><tr><th scope="col">Critère</th><th scope="col">Clairière</th><th scope="col">Canopée</th><th scope="col">Horizon</th></tr></thead><tbody><tr><th scope="row">Budget TTC</th><td>28 500–31 500 €</td><td>43 800–47 600 €</td><td>64 200–69 800 €</td></tr><tr><th scope="row">Terrasse</th><td>28 m²</td><td>36 m² + pergola</td><td>44 m² équipée</td></tr><tr><th scope="row">Délai</th><td>4–5 semaines</td><td>6–7 semaines</td><td>8–10 semaines</td></tr><tr><th scope="row">Apport distinctif</th><td>Usages essentiels</td><td>Ombre et strates végétales</td><td>Cuisine et point d’eau</td></tr></tbody></table></div>
+      <div class="mobile-compare" aria-label="Comparaison mobile"><article><p>Clairière → Canopée</p><h3>Plus d’ombre et de profondeur.</h3><ul><li>+ 8 m² de terrasse</li><li>Pergola légère ajoutée</li><li>Plantations multi-strates</li><li>Environ 2 semaines supplémentaires</li></ul></article><article><p>Canopée → Horizon</p><h3>Une véritable pièce à vivre.</h3><ul><li>+ 8 m² de terrasse</li><li>Cuisine extérieure</li><li>Point d’eau décoratif</li><li>2 à 3 semaines supplémentaires</li></ul></article></div>
+      <aside class="estimate-method"><strong>Comment lire cette estimation</strong><p>Fourchettes fondées sur les surfaces et matériaux d’intention, avec un accès chantier standard. Hors étude de sol, autorisations et adaptations techniques après visite.</p></aside>
+    </div></section>
+
+    <section class="section prepare" id="preparer" aria-labelledby="prepare-title">
+      <header class="section-heading"><div><p class="eyebrow">03 — PRÉPARER L’ÉCHANGE</p><h2 id="prepare-title">Que souhaitez-vous préciser ?</h2></div><p>Choisissez une action. Le contenu reste uniquement sur cet appareil dans cette démonstration.</p></header>
+      <div class="prepare-actions"><button type="button" data-reveal="questionPanel"><span>01</span><strong>Poser une question</strong><small>Budget, entretien, matériaux…</small></button><button type="button" data-reveal="appointmentPanel"><span>02</span><strong>Préparer un échange</strong><small>Rappel, visio ou visite fictive</small></button><button type="button" id="preparePrint"><span>03</span><strong>Exporter la sélection</strong><small>Imprimer ou enregistrer en PDF</small></button></div>
+
+      <div class="form-panel" id="questionPanel" hidden>
+        <form id="questionForm" novalidate><div class="form-head"><div><p class="eyebrow">VOTRE QUESTION</p><h3>Une question sur le projet ?</h3></div><button type="button" class="panel-close" data-close="questionPanel" aria-label="Fermer le formulaire de question">×</button></div>
+          <label for="questionSubject">Sujet</label><select id="questionSubject"><option value="Projet en général">Projet en général</option><option>Clairière</option><option>Canopée</option><option>Horizon</option></select>
+          <label for="questionText">Votre question <small>10 à 1 000 caractères</small></label><textarea id="questionText" minlength="10" maxlength="1000" rows="5" aria-describedby="questionHint questionError" placeholder="Ex. Peut-on conserver davantage de surface perméable ?" required></textarea><p id="questionHint" class="field-hint"><span id="questionCount">0</span>/1000</p>
+          <label class="consent"><input id="questionAck" type="checkbox" required><span>J’ai compris que cette note reste locale dans la démonstration.</span></label><p class="form-error" id="questionError" role="alert"></p><button class="button primary" type="submit">Ajouter à ma sélection</button><p class="success-message" id="questionSuccess" hidden>Question enregistrée. <a href="#synthese">Voir ma synthèse</a></p>
+        </form>
+      </div>
+
+      <div class="form-panel" id="appointmentPanel" hidden>
+        <form id="appointmentForm" novalidate><div class="form-head"><div><p class="eyebrow">NOTRE ÉCHANGE</p><h3>Comment souhaitez-vous poursuivre ?</h3></div><button type="button" class="panel-close" data-close="appointmentPanel" aria-label="Fermer le formulaire d’échange">×</button></div>
+          <fieldset><legend>Modalité souhaitée</legend><div class="choice-row"><label><input type="radio" name="mode" value="Rappel"> Rappel</label><label><input type="radio" name="mode" value="Visio"> Visio</label><label><input type="radio" name="mode" value="Sur site"> Sur site</label></div></fieldset>
+          <fieldset><legend>Créneaux fictifs — février 2027</legend><label class="slot"><input type="checkbox" name="slot" value="Mardi 9 février 2027 · 9 h 30"> Mardi 9 février · 9 h 30</label><label class="slot"><input type="checkbox" name="slot" value="Jeudi 11 février 2027 · 14 h"> Jeudi 11 février · 14 h</label><label class="slot"><input type="checkbox" name="slot" value="Samedi 13 février 2027 · 11 h"> Samedi 13 février · 11 h</label></fieldset>
+          <label for="appointmentNote">Note facultative</label><textarea id="appointmentNote" maxlength="500" rows="3" placeholder="Un contexte utile pour l’échange…"></textarea><label class="consent"><input id="appointmentAck" type="checkbox" required><span>J’ai compris qu’aucun rendez-vous n’est réellement réservé.</span></label><p class="form-error" id="appointmentError" role="alert"></p><button class="button primary" type="submit">Ajouter à ma sélection</button><p class="success-message" id="appointmentSuccess" hidden>Demande préparée. <a href="#synthese">Voir ma synthèse</a></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="summary-section" id="synthese" aria-labelledby="summary-title"><div class="section">
+      <header class="summary-head"><div><p class="eyebrow">VOTRE SÉLECTION</p><h2 id="summary-title">Les points à reprendre ensemble.</h2></div><button class="button quiet" id="printButton">Imprimer / exporter</button></header>
+      <div class="summary-grid"><article><span>Votre piste préférée</span><strong id="summaryPreference">Aucune piste choisie</strong><button class="text-button" id="changePreference">Modifier</button></article><article><span>Votre question</span><strong id="summaryQuestion">Aucune question ajoutée</strong><button class="text-button" id="editQuestion">Modifier</button></article><article><span>Votre échange</span><strong id="summaryAppointment">Aucune demande préparée</strong><button class="text-button" id="editAppointment">Modifier</button></article></div>
+      <div class="summary-foot"><p>Choix enregistrés uniquement sur cet appareil. Aucune donnée n’est envoyée.</p><button class="text-button" id="resetButton">Effacer mes choix</button></div>
+    </div></section>
+  </main>
+
+  <nav class="mobile-nav" aria-label="Navigation mobile"><a href="#scenarios"><span>01</span>Explorer</a><a href="#comparaison"><span>02</span>Comparer</a><a href="#preparer"><span>03</span>Préparer</a><a href="#synthese"><span>04</span>Sélection</a></nav>
+
+  <footer><div><a class="brand inverse" href="#projet"><span class="brand-mark">O</span><span>ORÉE <small>Room</small></span></a><p>Le carnet de projet privé du Jardin Aurora.</p></div><div><strong>Atelier Canopée — entreprise fictive</strong><p>Démonstration sans paiement, signature ni réservation.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
